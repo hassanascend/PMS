@@ -20,8 +20,7 @@ const isValidSupabaseKey = supabaseAnonKey &&
   supabaseAnonKey !== '' && 
   supabaseAnonKey.length > 20;
 
-// Disable Supabase to use localStorage exclusively
-export const isSupabaseConfigured = false;
+export const isSupabaseConfigured = isValidSupabaseUrl && isValidSupabaseKey;
 
 console.log('isSupabaseConfigured:', isSupabaseConfigured);
 console.log('URL valid:', isValidSupabaseUrl);
